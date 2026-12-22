@@ -1,0 +1,2 @@
+# Evita que Windows cambie los saltos de linea y rompa el script Bash
+*.tf text eol=lf

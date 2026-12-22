@@ -1,0 +1,13 @@
+# Descargas y estado local de Terraform (el estado puede contener datos sensibles)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Llaves SSH
+*.pem
+techustart_key*
+
+# .terraform.lock.hcl SÍ se sube: fija la versión exacta del proveedor
